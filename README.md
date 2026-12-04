@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 2 | 2 | 0 | 4 |
+| 2 | 3 | 0 | 5 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@
 |---|---|---|---|---|
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [C++](Easy/0001-two-sum/solution.cpp) |
 | 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List, Math, Recursion | [C++](Medium/0002-add-two-numbers/solution.cpp) |
+| 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | [C++](Medium/0003-longest-substring-without-repeating-characters/solution.cpp) |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | [C++](Medium/0015-3sum/solution.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [C++](Easy/3884-first-matching-character-from-both-ends/solution.cpp) |
 <!-- problems:end -->
