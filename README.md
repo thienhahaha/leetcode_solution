@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 2 | 3 | 1 | 6 |
+| 2 | 4 | 1 | 7 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@
 | 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List, Math, Recursion | [C++](Medium/0002-add-two-numbers/solution.cpp) |
 | 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | [C++](Medium/0003-longest-substring-without-repeating-characters/solution.cpp) |
 | 0004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | Array, Binary Search, Divide and Conquer | [C++](Hard/0004-median-of-two-sorted-arrays/solution.cpp) |
+| 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | [C++](Medium/0005-longest-palindromic-substring/solution.cpp) |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | [C++](Medium/0015-3sum/solution.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [C++](Easy/3884-first-matching-character-from-both-ends/solution.cpp) |
 <!-- problems:end -->
