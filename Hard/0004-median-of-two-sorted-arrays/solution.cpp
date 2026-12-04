@@ -4,7 +4,7 @@ public:
         if (nums1.size() > nums2.size()) return findMedianSortedArrays(nums2, nums1);
 
         int n = nums1.size(), m = nums2.size();
-        int l = 0, r = n;
+        int l = 0, r = n; // cho nay ko phai index, ma la SO LUONG PHAN TU LAY  tu nums1
         int half = (n + m + 1) / 2;
 
         while (l <= r) {
