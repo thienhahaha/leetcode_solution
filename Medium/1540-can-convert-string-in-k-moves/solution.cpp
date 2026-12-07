@@ -26,3 +26,6 @@ public:
         return true;
     }
 };
+
+// bai nay lan dau la ket o khuc : khi gap so dif, dung while lap lai tu dau (ko toi uu) O(n^2)
+// cach nay nhu dp, luu lai lan cuoi dif da dung la nextDif, O(n)
