@@ -11,3 +11,5 @@ public:
         return result;
     }
 };
+
+// y tuong : tham lam : xu ly su tuong quan giua cost1, cost2, costBoth
