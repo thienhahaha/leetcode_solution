@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 11 | 1 | 15 |
+| 3 | 12 | 1 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -22,6 +22,7 @@
 | 1217 | [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) | Easy | Array, Math, Greedy | [C++](Easy/1217-minimum-cost-to-move-chips-to-the-same-position/solution.cpp) |
 | 1540 | [Can Convert String in K Moves](https://leetcode.com/problems/can-convert-string-in-k-moves/) | Medium | Hash Table, String | [C++](Medium/1540-can-convert-string-in-k-moves/solution.cpp) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [C++](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.cpp) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Array, Prefix Sum | [C++](Medium/2256-minimum-average-difference/solution.cpp) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [C++](Medium/3561-resulting-string-after-adjacent-removals/solution.cpp) |
 | 3638 | [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) | Medium | Array, Dynamic Programming, Stack, Greedy, Monotonic Stack | [C++](Medium/3638-maximum-balanced-shipments/solution.cpp) |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Math, Greedy | [C++](Medium/3789-minimum-cost-to-acquire-required-items/solution.cpp) |
