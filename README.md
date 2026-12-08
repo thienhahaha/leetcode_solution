@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 12 | 1 | 16 |
+| 4 | 12 | 1 | 17 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@
 | 0006 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | String | [C++](Medium/0006-zigzag-conversion/solution.cpp) |
 | 0007 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Math | [C++](Medium/0007-reverse-integer/solution.cpp) |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | [C++](Medium/0015-3sum/solution.cpp) |
+| 0830 | [Positions of Large Groups](https://leetcode.com/problems/positions-of-large-groups/) | Easy | String | [C++](Easy/0830-positions-of-large-groups/solution.cpp) |
 | 1217 | [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) | Easy | Array, Math, Greedy | [C++](Easy/1217-minimum-cost-to-move-chips-to-the-same-position/solution.cpp) |
 | 1540 | [Can Convert String in K Moves](https://leetcode.com/problems/can-convert-string-in-k-moves/) | Medium | Hash Table, String | [C++](Medium/1540-can-convert-string-in-k-moves/solution.cpp) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [C++](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.cpp) |
