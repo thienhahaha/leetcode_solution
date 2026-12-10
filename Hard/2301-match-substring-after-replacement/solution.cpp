@@ -26,3 +26,7 @@ public:
         return false;
     }
 };
+
+// y tuong : hashmap
+// y tuong ban dau : sinh ra tat ca cac tap con sub nhung so luong qua lon LTE
+// o day vua duyet vua check, su dung hashmap long hashmap (super vjp)
