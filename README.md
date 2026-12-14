@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 14 | 2 | 21 |
+| 5 | 14 | 3 | 22 |
 <!-- stats:end -->
 
 ## Problems
@@ -24,6 +24,7 @@
 | 1540 | [Can Convert String in K Moves](https://leetcode.com/problems/can-convert-string-in-k-moves/) | Medium | Hash Table, String | [C++](Medium/1540-can-convert-string-in-k-moves/solution.cpp) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | String | [C++](Easy/1844-replace-all-digits-with-characters/solution.cpp) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [C++](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.cpp) |
+| 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | Array, Dynamic Programming, Matrix | [C++](Hard/2088-count-fertile-pyramids-in-a-land/solution.cpp) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Array, Prefix Sum | [C++](Medium/2256-minimum-average-difference/solution.cpp) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [C++](Medium/2295-replace-elements-in-an-array/solution.cpp) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | Array, Hash Table, String, String Matching | [C++](Hard/2301-match-substring-after-replacement/solution.cpp) |
