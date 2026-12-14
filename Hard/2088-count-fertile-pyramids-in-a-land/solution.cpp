@@ -31,3 +31,8 @@ public:
         return result;
     }
 };
+
+// y tuong :
+// lam bth = O(n^4)
+// lam prefix => O(n^3) : dem diem bat dau va do dai so 1 roi duyet hang ngang
+// lam kieu nay O(n^2) : super vjp
