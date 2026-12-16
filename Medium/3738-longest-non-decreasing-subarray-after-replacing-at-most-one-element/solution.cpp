@@ -17,6 +17,7 @@ public:
             }
 
             if (i >= 2 && nums[i - 2] <= nums[i]) dp_1[i] = max(dp_1[i], dp_0[i - 2] + 2);
+            //nay keu dp_1 ko dc xoa tai i nen ko cap nhat dp1 , giu lai gia tri nay de tinh th
 
             result = max({result, dp_0[i], dp_1[i], dp_0[i - 1] + 1});
         }
@@ -24,3 +25,15 @@ public:
         return result;
     }
 };
+
+// y tuong : dp0, dp1 
+// y tuong sai : dp1 la do dai ... xoa trong doan ket thuc tai i (co the xoa ca i , xoa i - 1 -> ...)
+// xet            2 1 3 4 2
+// khi gap 2 o cuoi, dp1[i] = dp0[i - 1] + 1, dp1[i - 1] + 1
+// nhung ko biet dp1[i - 1] la xoa o dau , xoa o 3 thi chet
+
+// y tuong dung : dp1 la xoa trong doan ma ko xoa tai i
+// khi gap 2 o cuoi, 1 la xoa tai i, 2 la xoa tai i - 1
+// ma hoi nay keu dp1 ko xoa tai i nen ko cap nhat dp1 , chi giu lai gia tri de xet max th
+// neu xoa tai i - 1 , dieu kien de noi chuoi dp0[i - 2] la nums[i - 2] <= nums[i]
+// con ko noi chuoi dc thi = 2
