@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 15 | 3 | 23 |
+| 5 | 16 | 3 | 24 |
 <!-- stats:end -->
 
 ## Problems
@@ -32,6 +32,7 @@
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [C++](Medium/3561-resulting-string-after-adjacent-removals/solution.cpp) |
 | 3638 | [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) | Medium | Array, Dynamic Programming, Stack, Greedy, Monotonic Stack | [C++](Medium/3638-maximum-balanced-shipments/solution.cpp) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | Array, Math, Greedy, Sorting | [C++](Medium/3732-maximum-product-of-three-elements-after-one-replacement/solution.cpp) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | Array, Dynamic Programming | [C++](Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.cpp) |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Math, Greedy | [C++](Medium/3789-minimum-cost-to-acquire-required-items/solution.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [C++](Easy/3884-first-matching-character-from-both-ends/solution.cpp) |
 <!-- problems:end -->
