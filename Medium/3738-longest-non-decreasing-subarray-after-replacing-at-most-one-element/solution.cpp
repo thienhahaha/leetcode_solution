@@ -16,10 +16,16 @@ public:
                 dp_1[i] = 2;
             }
 
-            if (i >= 2 && nums[i - 2] <= nums[i]) dp_1[i] = max(dp_1[i], dp_0[i - 2] + 2);
-            //nay keu dp_1 ko dc xoa tai i nen ko cap nhat dp1 , giu lai gia tri nay de tinh th
+            // thay nums[i - 1]
+            int temp1 = 2;
+            if (i >= 2 && nums[i - 2] <= nums[i]) temp1 = dp_0[i - 2] + 2;
+            dp_1[i] = max(dp_1[i], temp1);
 
-            result = max({result, dp_0[i], dp_1[i], dp_0[i - 1] + 1});
+            //thay nums[i]
+            int temp2 = 2;
+            temp2 = dp_0[i - 1] + 1;
+
+            result = max({result, dp_0[i], dp_1[i], temp2});
         }
 
         return result;
