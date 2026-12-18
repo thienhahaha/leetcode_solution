@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 16 | 3 | 24 |
+| 5 | 17 | 3 | 25 |
 <!-- stats:end -->
 
 ## Problems
@@ -34,5 +34,6 @@
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | Array, Math, Greedy, Sorting | [C++](Medium/3732-maximum-product-of-three-elements-after-one-replacement/solution.cpp) |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | Array, Dynamic Programming | [C++](Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.cpp) |
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Math, Greedy | [C++](Medium/3789-minimum-cost-to-acquire-required-items/solution.cpp) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | Array, Enumeration | [C++](Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [C++](Easy/3884-first-matching-character-from-both-ends/solution.cpp) |
 <!-- problems:end -->
