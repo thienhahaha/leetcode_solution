@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 17 | 3 | 25 |
+| 6 | 17 | 3 | 26 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,6 +23,7 @@
 | 1217 | [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) | Easy | Array, Math, Greedy | [C++](Easy/1217-minimum-cost-to-move-chips-to-the-same-position/solution.cpp) |
 | 1540 | [Can Convert String in K Moves](https://leetcode.com/problems/can-convert-string-in-k-moves/) | Medium | Hash Table, String | [C++](Medium/1540-can-convert-string-in-k-moves/solution.cpp) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | String | [C++](Easy/1844-replace-all-digits-with-characters/solution.cpp) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Array, Two Pointers, String | [C++](Easy/1961-check-if-string-is-a-prefix-of-array/solution.cpp) |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Array, Depth-First Search, Breadth-First Search, Matrix | [C++](Medium/1992-find-all-groups-of-farmland/solution.cpp) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [C++](Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.cpp) |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | Array, Dynamic Programming, Matrix | [C++](Hard/2088-count-fertile-pyramids-in-a-land/solution.cpp) |
