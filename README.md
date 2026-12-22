@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 17 | 3 | 26 |
+| 7 | 17 | 3 | 27 |
 <!-- stats:end -->
 
 ## Problems
@@ -30,6 +30,7 @@
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Array, Prefix Sum | [C++](Medium/2256-minimum-average-difference/solution.cpp) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [C++](Medium/2295-replace-elements-in-an-array/solution.cpp) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | Array, Hash Table, String, String Matching | [C++](Hard/2301-match-substring-after-replacement/solution.cpp) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | Hash Table, String, Greedy, Sorting, Counting | [C++](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.cpp) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [C++](Medium/3561-resulting-string-after-adjacent-removals/solution.cpp) |
 | 3638 | [Maximum Balanced Shipments](https://leetcode.com/problems/maximum-balanced-shipments/) | Medium | Array, Dynamic Programming, Stack, Greedy, Monotonic Stack | [C++](Medium/3638-maximum-balanced-shipments/solution.cpp) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | Array, Math, Greedy, Sorting | [C++](Medium/3732-maximum-product-of-three-elements-after-one-replacement/solution.cpp) |
