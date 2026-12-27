@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 18 | 3 | 28 |
+| 8 | 18 | 3 | 29 |
 <!-- stats:end -->
 
 ## Problems
@@ -39,4 +39,5 @@
 | 3789 | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium | Math, Greedy | [C++](Medium/3789-minimum-cost-to-acquire-required-items/solution.cpp) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | Array, Enumeration | [C++](Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.cpp) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [C++](Easy/3884-first-matching-character-from-both-ends/solution.cpp) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | Math, String, Simulation | [C++](Easy/3894-traffic-signal-color/solution.cpp) |
 <!-- problems:end -->
