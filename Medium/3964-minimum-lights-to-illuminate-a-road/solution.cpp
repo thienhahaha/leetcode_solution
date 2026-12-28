@@ -49,3 +49,7 @@ public:
         return result;
     }
 };
+
+
+// tu duy ban dau : O(n logn)
+// phan roi gop mang , thao tac tren mang da gop la unlighted 
