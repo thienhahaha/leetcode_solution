@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 19 | 3 | 30 |
+| 9 | 19 | 3 | 31 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,6 +23,7 @@
 | 0830 | [Positions of Large Groups](https://leetcode.com/problems/positions-of-large-groups/) | Easy | String | [C++](Easy/0830-positions-of-large-groups/solution.cpp) |
 | 1217 | [Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) | Easy | Array, Math, Greedy | [C++](Easy/1217-minimum-cost-to-move-chips-to-the-same-position/solution.cpp) |
 | 1540 | [Can Convert String in K Moves](https://leetcode.com/problems/can-convert-string-in-k-moves/) | Medium | Hash Table, String | [C++](Medium/1540-can-convert-string-in-k-moves/solution.cpp) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | Graph Theory | [C++](Easy/1791-find-center-of-star-graph/solution.cpp) |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | String | [C++](Easy/1844-replace-all-digits-with-characters/solution.cpp) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | Array, Two Pointers, String | [C++](Easy/1961-check-if-string-is-a-prefix-of-array/solution.cpp) |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Array, Depth-First Search, Breadth-First Search, Matrix | [C++](Medium/1992-find-all-groups-of-farmland/solution.cpp) |
